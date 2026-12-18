@@ -3,7 +3,7 @@ import Foundation
 import SwiftUI
 
 enum SidebarItem: String, Hashable, CaseIterable, Identifiable {
-    case today, listening, reading, writing, speaking, mock, dictation, vocab, wrongBook, stats, coach, sync
+    case today, listening, reading, writing, speaking, mock, dictation, vocab, wrongBook, stats, coach, sync, phone
     var id: String { rawValue }
     var title: String {
         switch self {
@@ -19,6 +19,7 @@ enum SidebarItem: String, Hashable, CaseIterable, Identifiable {
         case .coach: return "弱项提升"
         case .stats: return "统计"
         case .sync: return "题库同步"
+        case .phone: return "手机同步"
         }
     }
     var symbol: String {
@@ -35,6 +36,7 @@ enum SidebarItem: String, Hashable, CaseIterable, Identifiable {
         case .coach: return "scope"
         case .stats: return "chart.bar.xaxis"
         case .sync: return "arrow.down.circle"
+        case .phone: return "iphone"
         }
     }
 }

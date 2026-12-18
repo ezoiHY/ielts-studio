@@ -27,8 +27,9 @@ struct RootView: View {
                     row(.coach)
                     row(.stats)
                 }
-                Section("题库") {
+                Section("同步") {
                     row(.sync)
+                    row(.phone)
                 }
             }
             .navigationSplitViewColumnWidth(min: 200, ideal: 220, max: 260)
@@ -99,6 +100,7 @@ private struct PageHost: View {
         case .coach: CoachView()
         case .stats: StatsView()
         case .sync: SyncView()
+        case .phone: PhoneSyncView()
         }
     }
 }

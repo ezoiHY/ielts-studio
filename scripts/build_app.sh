@@ -54,6 +54,7 @@ cat > "$APP/Contents/Info.plist" <<EOF
   <key>NSHighResolutionCapable</key><true/>
   <key>NSPrincipalClass</key><string>NSApplication</string>
   <key>CFBundleDevelopmentRegion</key><string>zh_CN</string>
+  <key>NSLocalNetworkUsageDescription</key><string>和安卓版同步学习记录时，在局域网里等手机连接。</string>
   <key>NSMicrophoneUsageDescription</key><string>口语练习时收录你的回答，实时发给 AI 考官对话，并在本机保存录音用于回放和批改。</string>
 </dict>
 </plist>
